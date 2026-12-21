@@ -172,4 +172,6 @@ output/*/zzbackup*/
 
 /verification/*/tr_run.*
 
+zzBackup
+
 .Rproj.user
