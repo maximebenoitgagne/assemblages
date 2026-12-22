@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Interannual controls of the phytoplankton assemblages in Baffin Bay"
+authors:
+  - family-names: "Benoît-Gagné"
+    given-names: "Maxime"
+    orcid: "https://orcid.org/0000-0002-1951-4189"  # optional, use your own
+version: "1.0.0"
+date-released: "2026-12-22"
+license: MIT  # match your LICENSE file
